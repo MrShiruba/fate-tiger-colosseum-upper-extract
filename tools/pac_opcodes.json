@@ -1,0 +1,2702 @@
+{
+ "0": {
+  "name": "core",
+  "ops": [
+   {
+    "name": "null",
+    "args": []
+   },
+   {
+    "name": "cmd_end",
+    "args": [],
+    "handler": "0x8856454"
+   },
+   {
+    "name": "cmd_jmp",
+    "args": [
+     "r4"
+    ],
+    "handler": "0x885650c"
+   },
+   {
+    "name": "cmd_call",
+    "args": [
+     "r4"
+    ],
+    "handler": "0x8856574"
+   },
+   {
+    "name": "cmd_result",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x88565e4"
+   },
+   {
+    "name": "cmd_resJmp",
+    "args": [
+     "t4",
+     "r4"
+    ],
+    "handler": "0x885664c"
+   },
+   {
+    "name": "cmd_resCall",
+    "args": [
+     "t4",
+     "r4"
+    ],
+    "handler": "0x88566fc"
+   },
+   {
+    "name": "cmd_mov",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88567b4"
+   },
+   {
+    "name": "cmd_add",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88568c4"
+   },
+   {
+    "name": "cmd_sub",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8856a90"
+   },
+   {
+    "name": "cmd_mul",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8856bb0"
+   },
+   {
+    "name": "cmd_div",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8856cd4"
+   },
+   {
+    "name": "cmd_inc",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8856df8"
+   },
+   {
+    "name": "cmd_dec",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8856ea4"
+   },
+   {
+    "name": "cmd_loop",
+    "args": [
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8856f50"
+   },
+   {
+    "name": "cmd_waitFrame",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8856fd0"
+   },
+   {
+    "name": "cmd_waitTime",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8857090"
+   },
+   {
+    "name": "cmd_rand",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8857190"
+   },
+   {
+    "name": "cmd_iand",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8857228"
+   },
+   {
+    "name": "cmd_ior",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8857298"
+   },
+   {
+    "name": "cmd_ixor",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8857308"
+   },
+   {
+    "name": "cmd_ifEQ",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8857378"
+   },
+   {
+    "name": "cmd_ifNE",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x88574bc"
+   },
+   {
+    "name": "cmd_ifLSE",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x885762c"
+   },
+   {
+    "name": "cmd_ifLBE",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x88577a0"
+   },
+   {
+    "name": "cmd_ifLS",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8857914"
+   },
+   {
+    "name": "cmd_ifLB",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8857a88"
+   },
+   {
+    "name": "cmd_ifAND",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8857bfc"
+   },
+   {
+    "name": "cmd_ifOR",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8857cd0"
+   },
+   {
+    "name": "cmd_ifCallEQ",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8857da4"
+   },
+   {
+    "name": "cmd_ifCallNE",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8857ef8"
+   },
+   {
+    "name": "cmd_ifCallLSE",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8858078"
+   },
+   {
+    "name": "cmd_ifCallLBE",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x88581fc"
+   },
+   {
+    "name": "cmd_ifCallLS",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8858380"
+   },
+   {
+    "name": "cmd_ifCallLB",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8858504"
+   },
+   {
+    "name": "cmd_ifCallAND",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8858688"
+   },
+   {
+    "name": "cmd_ifCallOR",
+    "args": [
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8858764"
+   },
+   {
+    "name": "cmd_flgSet",
+    "args": [
+     "r1",
+     "r4"
+    ],
+    "handler": "0x8858840"
+   },
+   {
+    "name": "cmd_flgClr",
+    "args": [
+     "r1",
+     "r4"
+    ],
+    "handler": "0x8858908"
+   },
+   {
+    "name": "cmd_flgSetId",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x88589d4"
+   },
+   {
+    "name": "cmd_flgClrId",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8858a54"
+   },
+   {
+    "name": "cmd_flgMov",
+    "args": [
+     "r4",
+     "r4"
+    ],
+    "handler": "0x8858ad8"
+   },
+   {
+    "name": "cmd_flgAND",
+    "args": [
+     "r4",
+     "r1",
+     "r4"
+    ],
+    "handler": "0x8858bec"
+   },
+   {
+    "name": "cmd_flgOR",
+    "args": [
+     "r4",
+     "r1",
+     "r4"
+    ],
+    "handler": "0x8858cf8"
+   },
+   {
+    "name": "cmd_flgZERO",
+    "args": [
+     "r4",
+     "r1",
+     "r4"
+    ],
+    "handler": "0x8858e08"
+   },
+   {
+    "name": "cmd_inxJmp",
+    "args": [
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8858f18"
+   },
+   {
+    "name": "cmd_stkDec",
+    "args": [],
+    "handler": "0x8858f90"
+   },
+   {
+    "name": "cmd_stkClr",
+    "args": [],
+    "handler": "0x8858ff0"
+   },
+   {
+    "name": "cmd_break",
+    "args": [
+     "t4",
+     "s"
+    ],
+    "handler": "0x8859034"
+   },
+   {
+    "name": "cmd_string",
+    "args": [
+     "s"
+    ],
+    "handler": "0x8859080"
+   },
+   {
+    "name": "cmd_print",
+    "args": [
+     "s",
+     "t4"
+    ],
+    "handler": "0x88590b8"
+   },
+   {
+    "name": "cmd_textOut",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885911c"
+   },
+   {
+    "name": "cmd_setSleep",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8859168"
+   },
+   {
+    "name": "cmd_sinf",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88591b8"
+   },
+   {
+    "name": "cmd_cosf",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8859264"
+   },
+   {
+    "name": "cmd_abs",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8859310"
+   },
+   {
+    "name": "cmd_setLabelId",
+    "args": [
+     "t4",
+     "r4"
+    ],
+    "handler": "0x88593e8"
+   },
+   {
+    "name": "cmd_callLabelId",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x88594b4"
+   },
+   {
+    "name": "cmd_jmpLabelId",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8859458"
+   },
+   {
+    "name": "cmd_mod",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88569e4"
+   },
+   {
+    "name": "cmd_memset",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8859530"
+   },
+   {
+    "name": "cmd_memcpy",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8859688"
+   },
+   {
+    "name": "cmd_flgMemcpy",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885971c"
+   },
+   {
+    "name": "cmd_stringEnable",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8859844"
+   }
+  ]
+ },
+ "1": {
+  "name": "message",
+  "ops": [
+   {
+    "name": "null",
+    "args": []
+   },
+   {
+    "name": "setCurrentWindow",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8859dbc"
+   },
+   {
+    "name": "setWindowPosition",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8859e20"
+   },
+   {
+    "name": "setWindowName",
+    "args": [
+     "s",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8859ea8"
+   },
+   {
+    "name": "setWindowNameLabel",
+    "args": [
+     "r4",
+     "L",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8859fc8"
+   },
+   {
+    "name": "setTextOffset",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885a12c"
+   },
+   {
+    "name": "showWindow",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885a1b4"
+   },
+   {
+    "name": "setFontScale",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885a33c"
+   },
+   {
+    "name": "setFontColor",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885a3d8"
+   },
+   {
+    "name": "waitMessage",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885a504"
+   },
+   {
+    "name": "setWindowZ",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885a5c4"
+   },
+   {
+    "name": "waitPause",
+    "args": [],
+    "handler": "0x885a628"
+   },
+   {
+    "name": "showPuaseSymbol",
+    "args": [],
+    "handler": "0x885a7cc"
+   },
+   {
+    "name": "setMessage",
+    "args": [
+     "s"
+    ],
+    "handler": "0x885a7d8"
+   },
+   {
+    "name": "setMessageLabel",
+    "args": [
+     "r4",
+     "L"
+    ],
+    "handler": "0x885a830"
+   },
+   {
+    "name": "clearMessage",
+    "args": [],
+    "handler": "0x885a9a0"
+   },
+   {
+    "name": "loadWindowModel",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885af54"
+   },
+   {
+    "name": "setWindowMotion",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885b0b4"
+   },
+   {
+    "name": "enableMotionLoop",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885b144"
+   },
+   {
+    "name": "playVoice",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885b720"
+   },
+   {
+    "name": "loadVoice",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885b92c"
+   },
+   {
+    "name": "clearVoice",
+    "args": [],
+    "handler": "0x885b984"
+   },
+   {
+    "name": "waitVoice",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885b874"
+   },
+   {
+    "name": "playBGM",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885ba44"
+   },
+   {
+    "name": "loadBGM",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885bbcc"
+   },
+   {
+    "name": "clearBGM",
+    "args": [],
+    "handler": "0x885bc24"
+   },
+   {
+    "name": "releaseCache",
+    "args": [],
+    "handler": "0x885bf40"
+   },
+   {
+    "name": "waitWindowModel",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885afd0"
+   },
+   {
+    "name": "clearWindowModel",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885b05c"
+   },
+   {
+    "name": "fadeMasterVolume",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885bdcc"
+   },
+   {
+    "name": "fadeBGMVolume",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885be48"
+   },
+   {
+    "name": "fadeVoiceVolume",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885bec4"
+   },
+   {
+    "name": "moveWindow",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885a9dc"
+   },
+   {
+    "name": "stopBGM",
+    "args": [],
+    "handler": "0x885bcb0"
+   },
+   {
+    "name": "waitBGMVolume",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885bce4"
+   },
+   {
+    "name": "setFontCharacterSeparation",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885a43c"
+   },
+   {
+    "name": "setFontInterlinearSpace",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885a4a0"
+   },
+   {
+    "name": "setWindowModelColor",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885b1dc"
+   },
+   {
+    "name": "setWindowModelColorAnimation",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885b26c"
+   },
+   {
+    "name": "waitWindowModelColorAnimation",
+    "args": [],
+    "handler": "0x885b30c"
+   },
+   {
+    "name": "setMoveWindow",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885aaac"
+   },
+   {
+    "name": "waitMoveWindow",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885ae94"
+   },
+   {
+    "name": "waitAllMoveWindow",
+    "args": [],
+    "handler": "0x885af18"
+   },
+   {
+    "name": "setWindowScale",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885b6bc"
+   },
+   {
+    "name": "isShowWindow",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885a234"
+   },
+   {
+    "name": "hideWindows",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885a29c"
+   },
+   {
+    "name": "revertHideWindows",
+    "args": [],
+    "handler": "0x885a300"
+   },
+   {
+    "name": "playSE",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885bfcc"
+   },
+   {
+    "name": "loadSE",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885bf74"
+   },
+   {
+    "name": "clearSE",
+    "args": [],
+    "handler": "0x885c1f8"
+   },
+   {
+    "name": "waitSEAll",
+    "args": [],
+    "handler": "0x885c0ec"
+   },
+   {
+    "name": "waitSE",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885c164"
+   },
+   {
+    "name": "getLastPlaySEVoiceChannel",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885c2b8"
+   },
+   {
+    "name": "stopSEAll",
+    "args": [],
+    "handler": "0x885c314"
+   },
+   {
+    "name": "stopSE",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885c348"
+   },
+   {
+    "name": "fadeSEVolume",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885c3a0"
+   },
+   {
+    "name": "waitSEVolume",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885c440"
+   },
+   {
+    "name": "setTextSpeed",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885c574"
+   },
+   {
+    "name": "waitPauseEx",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885a66c"
+   },
+   {
+    "name": "setAutoPlay",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885c5cc"
+   },
+   {
+    "name": "resetTimer",
+    "args": [],
+    "handler": "0x885c684"
+   },
+   {
+    "name": "waitTimer",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885c698"
+   },
+   {
+    "name": "playVoiceEx",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885b7b4"
+   },
+   {
+    "name": "playBGMEx",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885badc"
+   },
+   {
+    "name": "setVoiceVolume",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885b9ec"
+   },
+   {
+    "name": "setBGMVolume",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885bd74"
+   },
+   {
+    "name": "autoSave",
+    "args": [],
+    "handler": "0x885c78c"
+   },
+   {
+    "name": "autoLoad",
+    "args": [],
+    "handler": "0x885c7fc"
+   },
+   {
+    "name": "addOptionMenuItem",
+    "args": [
+     "s",
+     "r4",
+     "t4"
+    ],
+    "handler": "0x885c86c"
+   },
+   {
+    "name": "setOptionMenuItem",
+    "args": [
+     "s",
+     "r4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885ca1c"
+   },
+   {
+    "name": "clearOptionMenu",
+    "args": [],
+    "handler": "0x885caf4"
+   },
+   {
+    "name": "enableOptionMenu",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885cb28"
+   },
+   {
+    "name": "addMsgWindowItem",
+    "args": [
+     "s"
+    ],
+    "handler": "0x885cb9c"
+   },
+   {
+    "name": "setMsgWindowItem",
+    "args": [
+     "s",
+     "t4"
+    ],
+    "handler": "0x885cbec"
+   },
+   {
+    "name": "clearMsgWindow",
+    "args": [],
+    "handler": "0x885cc54"
+   },
+   {
+    "name": "enableMsgWindow",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885cc88"
+   },
+   {
+    "name": "setOptionCancelLabel",
+    "args": [
+     "r4"
+    ],
+    "handler": "0x885ccfc"
+   },
+   {
+    "name": "setMsgWindowForm",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885cd54"
+   },
+   {
+    "name": "powerSaveOff",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885ce18"
+   },
+   {
+    "name": "getOptionState",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885ce84"
+   },
+   {
+    "name": "getTimer",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885c724"
+   },
+   {
+    "name": "setCancelVoice",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885cf00"
+   },
+   {
+    "name": "setMoveWindowEx",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885ab70"
+   },
+   {
+    "name": "setCurveMoveWindow",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885ac7c"
+   },
+   {
+    "name": "setWindowModelAlphaAnimation",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885b348"
+   },
+   {
+    "name": "waitWindowModelAlphaAnimation",
+    "args": [],
+    "handler": "0x885b4ac"
+   },
+   {
+    "name": "setWindowModelAlphaLoopAnimation",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885b3e8"
+   },
+   {
+    "name": "setWindowModelShake",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885b4e8"
+   },
+   {
+    "name": "waitWindowModelShake",
+    "args": [],
+    "handler": "0x885b680"
+   },
+   {
+    "name": "setCurveMoveWindowEx",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885ad64"
+   },
+   {
+    "name": "addSelectOptionMenuItem",
+    "args": [
+     "s",
+     "s",
+     "s",
+     "r4",
+     "r4",
+     "t4"
+    ],
+    "handler": "0x885c91c"
+   },
+   {
+    "name": "stopWindowModelShake",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885b5ac"
+   },
+   {
+    "name": "removeBGM",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885bc58"
+   },
+   {
+    "name": "removeSE",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885c260"
+   },
+   {
+    "name": "setSEVolume",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885c4f8"
+   },
+   {
+    "name": "shakeWindowModelChange",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885b604"
+   },
+   {
+    "name": "setPlayVoiceWindow",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885cf68"
+   },
+   {
+    "name": "getMoney",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885cff8"
+   },
+   {
+    "name": "setMoney",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885d054"
+   },
+   {
+    "name": "addMoney",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x885d0ac"
+   },
+   {
+    "name": "getMoneyDigit",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x885d11c"
+   },
+   {
+    "name": "setMessageMoney",
+    "args": [
+     "t4",
+     "s"
+    ],
+    "handler": "0x885a8d4"
+   }
+  ]
+ },
+ "2": {
+  "name": "menu",
+  "ops": [
+   {
+    "name": "null",
+    "args": []
+   },
+   {
+    "name": "padDirect",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8866290"
+   },
+   {
+    "name": "padStand",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8866304"
+   },
+   {
+    "name": "padRepeat",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8866378"
+   },
+   {
+    "name": "registToMenu",
+    "args": [
+     "s",
+     "r4"
+    ],
+    "handler": "0x8866460"
+   },
+   {
+    "name": "selectMenuItemCall",
+    "args": [
+     "t4",
+     "r4"
+    ],
+    "handler": "0x88664c8"
+   },
+   {
+    "name": "selectMenuItemJmp",
+    "args": [
+     "t4",
+     "r4"
+    ],
+    "handler": "0x88664d0"
+   },
+   {
+    "name": "memoryPrint",
+    "args": [],
+    "handler": "0x8866684"
+   },
+   {
+    "name": "setMenuPos",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88666b4"
+   },
+   {
+    "name": "padRelease",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x88663ec"
+   },
+   {
+    "name": "cameraDebugMenu",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "r4"
+    ],
+    "handler": "0x8866754"
+   }
+  ]
+ },
+ "3": {
+  "name": "GameSystemCommand",
+  "ops": [
+   {
+    "name": "null",
+    "args": []
+   },
+   {
+    "name": "changeState",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8867f44"
+   },
+   {
+    "name": "getCharacterID",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x88680cc"
+   },
+   {
+    "name": "getCostumeID",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8868144"
+   },
+   {
+    "name": "playSystemSE",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8868224"
+   },
+   {
+    "name": "setCostumeID",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x88681bc"
+   },
+   {
+    "name": "setStageID",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x886827c"
+   },
+   {
+    "name": "getCharacterCount",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8868380"
+   },
+   {
+    "name": "getCharacterParam",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x886841c"
+   },
+   {
+    "name": "setWinner",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x88685a8"
+   },
+   {
+    "name": "setRule",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x886868c"
+   },
+   {
+    "name": "setPointLimit",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x88686ec"
+   },
+   {
+    "name": "setTimeLimit",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x886874c"
+   },
+   {
+    "name": "getBattleMode",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8868320"
+   },
+   {
+    "name": "setVersusCharacter",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88687ac"
+   },
+   {
+    "name": "setVersusRule",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8868890"
+   },
+   {
+    "name": "setVersusRuleMessage",
+    "args": [
+     "s"
+    ],
+    "handler": "0x8868934"
+   },
+   {
+    "name": "setVersusRuleMessageLabel",
+    "args": [
+     "r4",
+     "L"
+    ],
+    "handler": "0x886898c"
+   },
+   {
+    "name": "setVersusStageID",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8868a30"
+   },
+   {
+    "name": "setVersusClear",
+    "args": [],
+    "handler": "0x8868b40"
+   },
+   {
+    "name": "setVersusPoint",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8868ad8"
+   },
+   {
+    "name": "getUserDifficulty",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8868b7c"
+   },
+   {
+    "name": "doContinue",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8868bec"
+   },
+   {
+    "name": "setBattleBgm",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8868c5c"
+   }
+  ]
+ },
+ "4": {
+  "name": "CharacterSetup",
+  "ops": [
+   {
+    "name": "null",
+    "args": []
+   },
+   {
+    "name": "setAlpha",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889468c"
+   },
+   {
+    "name": "setVoiceTiming",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8894878"
+   },
+   {
+    "name": "setBlurEffectTiming",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88949a8"
+   },
+   {
+    "name": "setVirtualBoneId",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8894c14"
+   },
+   {
+    "name": "getCostumeId",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8894c90"
+   },
+   {
+    "name": "createAttackInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8894ce8"
+   },
+   {
+    "name": "setAttackTiming",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8894f54"
+   },
+   {
+    "name": "createGuardInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88950bc"
+   },
+   {
+    "name": "setGuardTiming",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8895328"
+   },
+   {
+    "name": "setSystemEffectTimingPlayFixCharacterPosition",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889547c"
+   },
+   {
+    "name": "setSystemEffectTimingPlayCharacterPosition",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8895614"
+   },
+   {
+    "name": "setSystemEffectTimingPlayFixCharacterBonePosition",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88957ac"
+   },
+   {
+    "name": "setSystemEffectTimingPlayCharacterBonePosition",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88959e4"
+   },
+   {
+    "name": "setStatus",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8895c1c"
+   },
+   {
+    "name": "setCharacterEffectTimingPlayFixCharacterPosition",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8895e3c"
+   },
+   {
+    "name": "setCharacterEffectTimingPlayCharacterPosition",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8895fd4"
+   },
+   {
+    "name": "setCharacterEffectTimingPlayFixCharacterBonePosition",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889616c"
+   },
+   {
+    "name": "setCharacterEffectTimingPlayCharacterBonePosition",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88963a8"
+   },
+   {
+    "name": "setSpeed",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8895d78"
+   },
+   {
+    "name": "fire",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88965e4"
+   },
+   {
+    "name": "setCharacterTextureCrop",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889673c"
+   },
+   {
+    "name": "createCharacterTextureCropLayer",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x88968f4"
+   },
+   {
+    "name": "setShowStageTiming",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8896950"
+   },
+   {
+    "name": "setSeTiming",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889470c"
+   },
+   {
+    "name": "setVirtualMaterialId",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8896b20"
+   },
+   {
+    "name": "setCounterbalanceTiming",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8896b9c"
+   },
+   {
+    "name": "setBasePersonality",
+    "args": [
+     "r4"
+    ],
+    "handler": "0x8896dc0"
+   },
+   {
+    "name": "setRandomVoiceTiming",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8896f28"
+   },
+   {
+    "name": "lookAtMe",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889717c"
+   },
+   {
+    "name": "directionCamera",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88972ac"
+   },
+   {
+    "name": "setExtendPersonality",
+    "args": [
+     "r4",
+     "r4"
+    ],
+    "handler": "0x8896e20"
+   },
+   {
+    "name": "setStruggleJointlyPersonality",
+    "args": [
+     "r4",
+     "r4"
+    ],
+    "handler": "0x8896ea4"
+   },
+   {
+    "name": "setSeTimingOneShot",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8897760"
+   },
+   {
+    "name": "setVoiceTimingOneShot",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88978ac"
+   },
+   {
+    "name": "setRandomVoiceTimingOneShot",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88979e0"
+   },
+   {
+    "name": "setDifficultyCorrectionValue",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8897c38"
+   },
+   {
+    "name": "setSeTimingEx",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8897d44"
+   },
+   {
+    "name": "setBehindCameraStatus",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8897ec0"
+   },
+   {
+    "name": "setLockOnDistance",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8898158"
+   },
+   {
+    "name": "setKeenCompetition",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88981dc"
+   },
+   {
+    "name": "setStruggleJointly",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8898344"
+   },
+   {
+    "name": "setStruggleJointlySameCharacter",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8898434"
+   },
+   {
+    "name": "setStruggleJointlyRadius",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x8898544"
+   },
+   {
+    "name": "setStruggleJointlyDetectSe",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x889859c"
+   },
+   {
+    "name": "setStruggleJointlyParameterRatio",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88985f4"
+   },
+   {
+    "name": "setChangeTimeing",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88980d8"
+   },
+   {
+    "name": "setTigerCommandMantra",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88986bc"
+   },
+   {
+    "name": "setCharacterActionInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x88987c0"
+   },
+   {
+    "name": "setSharedRandomModelTextureCrop",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8898954"
+   },
+   {
+    "name": "setSharedRandomVoiceTiming",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8898b2c"
+   },
+   {
+    "name": "setFadeEffectTiming",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8898cd0"
+   }
+  ]
+ },
+ "5": {
+  "name": "StageSetup",
+  "ops": [
+   {
+    "name": "null",
+    "args": []
+   },
+   {
+    "name": "setAlpha",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x8899f9c"
+   },
+   {
+    "name": "addNpc",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889a01c"
+   },
+   {
+    "name": "addNpcEx",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889a29c"
+   },
+   {
+    "name": "setCharacterColor",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x889a544"
+   },
+   {
+    "name": "setItemAppearancePointCount",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x889a59c"
+   },
+   {
+    "name": "setItemInfoCount",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x889a5f8"
+   },
+   {
+    "name": "setItemAppearancePoint",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889a654"
+   },
+   {
+    "name": "addItemInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889a790"
+   },
+   {
+    "name": "setMaxActiveItemCount",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x889a834"
+   },
+   {
+    "name": "addItemResource",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889a890"
+   },
+   {
+    "name": "setStageModelMotion",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x889a9d0"
+   },
+   {
+    "name": "setStageSubModelMotion",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x889aa30"
+   },
+   {
+    "name": "addInitilizePosition",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889aa90"
+   },
+   {
+    "name": "setMapNodeMax",
+    "args": [
+     "r4",
+     "r4",
+     "r4",
+     "r4"
+    ],
+    "handler": "0x889aba8"
+   },
+   {
+    "name": "appendNode",
+    "args": [
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4"
+    ],
+    "handler": "0x889ac70"
+   },
+   {
+    "name": "connectLink",
+    "args": [
+     "r4",
+     "r4",
+     "r4"
+    ],
+    "handler": "0x889ae3c"
+   },
+   {
+    "name": "getDayTime",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x889afb8"
+   },
+   {
+    "name": "addEvent",
+    "args": [
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4"
+    ],
+    "handler": "0x889b020"
+   },
+   {
+    "name": "addSphereEventSwitch",
+    "args": [
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4"
+    ],
+    "handler": "0x889b174"
+   },
+   {
+    "name": "setItemAppearancePointOption",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x889b310"
+   },
+   {
+    "name": "addCylinderEventSwitch",
+    "args": [
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4",
+     "r4"
+    ],
+    "handler": "0x889b420"
+   },
+   {
+    "name": "addTimerEventSwitch",
+    "args": [
+     "r4",
+     "r4",
+     "r4",
+     "r4"
+    ],
+    "handler": "0x889b65c"
+   },
+   {
+    "name": "enableMetamorphose",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x889b78c"
+   }
+  ]
+ },
+ "6": {
+  "name": "Extra",
+  "ops": [
+   {
+    "name": "null",
+    "args": []
+   },
+   {
+    "name": "characterNameSelecterItemInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891c340"
+   },
+   {
+    "name": "characterNameSelecterItemFlag",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891c3e4"
+   },
+   {
+    "name": "faceViewer_setFaceItemInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "s"
+    ],
+    "handler": "0x891c628"
+   },
+   {
+    "name": "faceViewer_setFaceItemFlag",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891c754"
+   },
+   {
+    "name": "faceViewer_setFaceItemImage",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "s",
+     "s"
+    ],
+    "handler": "0x891c894"
+   },
+   {
+    "name": "setFlag",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891c988"
+   },
+   {
+    "name": "checkFlag",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891ca08"
+   },
+   {
+    "name": "registerFixResource",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "s"
+    ],
+    "handler": "0x891ca8c"
+   },
+   {
+    "name": "createDrawInfo",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x891cb58"
+   },
+   {
+    "name": "setupDrawInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891cbf4"
+   },
+   {
+    "name": "registerDrawInfo",
+    "args": [
+     "t4"
+    ],
+    "handler": "0x891ce00"
+   },
+   {
+    "name": "sePlayer_setSEItemInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "s",
+     "s"
+    ],
+    "handler": "0x891cea4"
+   },
+   {
+    "name": "sePlayer_setSEItemFlag",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891cfbc"
+   },
+   {
+    "name": "sePlayer_getSEItemCount",
+    "args": [
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891d0fc"
+   },
+   {
+    "name": "sePlayer_getSESheetCount",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891d1d0"
+   },
+   {
+    "name": "bgmPlayer_setBGMItemInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "s",
+     "s"
+    ],
+    "handler": "0x891d280"
+   },
+   {
+    "name": "bgmPlayer_setBGMItemFlag",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891d398"
+   },
+   {
+    "name": "eventViewer_setItemInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "s",
+     "s"
+    ],
+    "handler": "0x891d4b4"
+   },
+   {
+    "name": "eventViewer_setItemFlag",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891d5a8"
+   },
+   {
+    "name": "eventViewer_setItemImage",
+    "args": [
+     "t4",
+     "t4",
+     "s",
+     "s"
+    ],
+    "handler": "0x891d6c4"
+   },
+   {
+    "name": "characterViewer_setItemInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "s",
+     "s"
+    ],
+    "handler": "0x891d794"
+   },
+   {
+    "name": "characterViewer_setItemFlag",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891d888"
+   },
+   {
+    "name": "characterViewer_setItemImage",
+    "args": [
+     "t4",
+     "t4",
+     "s",
+     "s"
+    ],
+    "handler": "0x891d9a4"
+   },
+   {
+    "name": "scenarioPlayer_setSheetInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891da74"
+   },
+   {
+    "name": "scenarioPlayer_setEpisodeInfo",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891dbe0"
+   },
+   {
+    "name": "scenarioPlayer_setSheetFlag",
+    "args": [
+     "t4",
+     "t4",
+     "t4",
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891dcfc"
+   },
+   {
+    "name": "scenarioPlayer_setOP",
+    "args": [
+     "t4",
+     "t4"
+    ],
+    "handler": "0x891de3c"
+   }
+  ]
+ }
+}
