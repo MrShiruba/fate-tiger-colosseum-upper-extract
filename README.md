@@ -6,9 +6,9 @@ Tools and documentation to extract the files of **Fate/tiger colosseum Upper**
 > **No game files are included.** This repository only contains scripts and documentation.
 > You need your own copy of the game.
 
-For the first game (ULJM05266), see [`../fate-tiger-colosseum`](../fate-tiger-colosseum).
-Upper's `BUILDED.BND` looks the same but is not: it has **no file names** (only CRC-32 hashes)
-and most files are **compressed** (TZIP / aPLib). That is why the first game's tool finds nothing.
+This tool is for **Upper only**. The first game (ULJM05266) stores its files differently and
+needs its own tool: Upper's `BUILDED.BND` has **no file names** (only CRC-32 hashes) and most
+files are **compressed** (TZIP / aPLib).
 
 ## Requirements
 
@@ -60,10 +60,9 @@ All commands accept extra name sources:
 # a decrypted EBOOT (e.g. dumped with PPSSPP): every file name in it is tried
 python3 fate_tiger_upper.py extract BUILDED.BND --eboot EBOOT_decrypted.BIN
 
-# any text file with one path per line; the output of the first game's
-# "fate_tiger.py list" works as it is (Upper reuses many of its paths)
-python3 ../fate-tiger-colosseum/fate_tiger.py list TIGER/BUILDED.BND > tiger_list.txt
-python3 fate_tiger_upper.py extract BUILDED.BND --names tiger_list.txt
+# any text file with one path per line (a file list of the first game works as it is,
+# since Upper reuses many of its paths)
+python3 fate_tiger_upper.py extract BUILDED.BND --names my_names.txt
 ```
 
 A line can be a full path or a path relative to a folder (`c150_kir_c1/g150kir1.gmo` is found
