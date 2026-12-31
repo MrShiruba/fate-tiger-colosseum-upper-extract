@@ -1,7 +1,8 @@
-# Fate/tiger colosseum Upper — extraction tools
+# Fate/tiger colosseum Upper (PSP) — BUILDED.BND extractor
 
-Tools and documentation to extract the files of **Fate/tiger colosseum Upper**
-(PSP, 2008, cavia / TYPE-MOON / Capcom, product code ULJM05360).
+Tools and documentation to extract (unpack / rip) the files of **Fate/tiger colosseum Upper**
+(フェイト/タイガーころしあむ アッパー, PSP, 2008, cavia / TYPE-MOON / Capcom, product code ULJM05360):
+3D models, textures, voices, music and story scripts.
 
 > **No game files are included.** This repository only contains scripts and documentation.
 > You need your own copy of the game.
